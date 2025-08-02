@@ -46,7 +46,7 @@ function countDownTimer() {
 }
 
 
-let timerId = setInterval(randomSquare, 300)
+let timerId = setInterval(randomSquare, 400)
 
 let countDownTimerId = setInterval(countDownTimer, 1000)
 
