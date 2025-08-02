@@ -1,0 +1,54 @@
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: "Geist", sans-serif;
+    padding: 1rem;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(80px, 1fr));
+    gap: 10px;
+    width: 100%;
+    max-width: 600px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+h2 {
+    font-size: 1rem;
+}
+
+.square {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    border: 1px solid black;
+}
+
+.mole {
+    background: url('images/cl.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.info {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    justify-content: space-between;
+    gap: 2rem;
+    margin-bottom: 1rem;
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+}
+
+.score, .time-left {
+    display: flex;
+    gap: 5px;
+}
